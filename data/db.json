@@ -1,0 +1,27 @@
+{
+    "usuarios" : [
+        {
+            "id": 1,
+            "nome": "Papiro",
+            "email": "papiroomelhor@gmail.com",
+            "senha": "789"
+            
+        },
+        {
+
+            "id": 12,
+            "nome": "Receba",
+            "email": "recebagracasadeuspai@gmail.com",
+            "senha": "1853521"
+
+        },
+        {
+            "id": 69,
+            "nome": "Relampago",
+            "email": "katiao@gmail.com",
+            "senha": "890"
+        }
+    ]
+
+
+}

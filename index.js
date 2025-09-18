@@ -8,7 +8,9 @@ const app = express()
 const port = 5001
 
 const path =require('path')
-const caminho =path.join(__dirname, "views")
+const caminho = path.join(__dirname, "views")
+
+const userRoutes = require()
 
 app.get("/home", (req,res) => {
     res.status(200)
